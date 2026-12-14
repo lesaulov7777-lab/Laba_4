@@ -1,6 +1,4 @@
-#define main lab4_program_main
-#include "../src/main.cpp"
-#undef main
+#include "../src/common.h"
 #include <cassert>
 #include <numeric>
 
